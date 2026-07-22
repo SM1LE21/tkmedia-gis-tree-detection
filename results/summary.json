@@ -1,0 +1,22 @@
+{
+  "input_file": "/Users/tun/Documents/Tk-Media Development/tkmedia-gis-tree-detection/data/OSBS_029.tif",
+  "native_crs": "EPSG:32617",
+  "pixel_size_m": {
+    "x": 0.1,
+    "y": 0.1
+  },
+  "raster_size_px": {
+    "width": 400,
+    "height": 400
+  },
+  "prediction_method": "predict_image",
+  "score_threshold": 0.3,
+  "model": "weecology/deepforest-tree",
+  "total_tree_count": 55,
+  "zone_counts": {
+    "NW": 10,
+    "NE": 15,
+    "SW": 14,
+    "SE": 16
+  }
+}
