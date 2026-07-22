@@ -1,0 +1,9 @@
+# Tested on Python 3.12, macOS arm64, CPU only.
+deepforest==2.1.0
+rasterio==1.5.0
+geopandas==1.1.4
+shapely==2.1.2
+matplotlib==3.11.1
+numpy==2.5.1
+pillow==12.3.0
+pyogrio==0.13.0
